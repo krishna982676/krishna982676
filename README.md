@@ -22,26 +22,6 @@
 
 ---
 
-## ⚡ Terminal Briefing
-
-```bash
-┌──(krishna@portfolio)-[~/about-me]
-└─$ cat profile.json
-{
-  "identity"   : "Krishna Yadav",
-  "role"       : "CSE Undergraduate @ Chandigarh University ('28)",
-  "location"   : "Panipat, Haryana, India",
-  "cgpa"       : "8.57 / 10",
-  "core_focus" : ["Competitive Programming", "Full-Stack Architecture"],
-  "passions"   : ["Algorithmic Problem Solving", "Building Production-Grade Apps"],
-  "currently"  : ["Shipping full-stack projects", "Grinding LeetCode & Codeforces", "Learning React deeply"],
-  "open_to"    : ["Internships", "Collaborations", "Open Source"],
-  "status"     : "Available for opportunities"
-}
-```
-
----
-
 ## 🛠️ Tech Arsenal
 
 <div align="center">
